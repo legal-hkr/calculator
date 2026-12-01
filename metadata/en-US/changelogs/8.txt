@@ -1,0 +1,4 @@
+v0.2.6
+
+Changes:
+- Icons in the app and its widgets are now filled, as in newer Android apps

@@ -1,0 +1,4 @@
+v0.2.6
+
+Zmiany:
+- Ikony w aplikacji i widżetach są teraz wypełnione, jak w nowszych aplikacjach Androida
