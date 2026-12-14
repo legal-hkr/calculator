@@ -8,8 +8,8 @@ import sh.hnet.calculator.engine.number.Real
  * (`*` `/` `:` `-` `^` `sqrt` `pi`), function names with a parenthesis, `2e5` as an exponent, a
  * trailing `=`, `Ans` as [ans] (unreadable without one). Whitespace is ignored; text over several lines is not read.
  *
- * Decimal separators: [decimalComma] (Polish) reads both `,` and `.` as decimal and spaces as
- * grouping; English reads `.` as decimal and `,` as grouping, unless a single comma is not followed
+ * Decimal separators: [decimalComma] (Polish, German, Spanish, French) reads both `,` and `.` as decimal and spaces as
+ * grouping; the others read `.` as decimal and `,` as grouping, unless a single comma is not followed
  * by exactly three digits (`3,5`). In a number with both, the last one is the decimal separator.
  */
 object Paste {

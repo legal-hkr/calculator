@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">電卓</string>
+
+    <!-- Common -->
+    <string name="button_cancel">キャンセル</string>
+    <string name="button_close">閉じる</string>
+    <string name="button_copy">コピー</string>
+    <string name="button_restore">復元</string>
+    <string name="content_description_back">戻る</string>
+    <string name="msg_copied">コピーしました</string>
+    <string name="msg_no_browser">リンクを開くアプリがありません</string>
+
+    <!-- Calculator -->
+    <string name="title_mode_calculator">電卓</string>
+    <string name="tooltip_settings">設定</string>
+    <string name="content_description_delete">削除</string>
+    <string name="desc_delete_long_press">長押しですべてクリア</string>
+    <string name="content_description_clear">クリア</string>
+    <string name="content_description_bracket">括弧</string>
+    <string name="content_description_open_bracket">開き括弧</string>
+    <string name="content_description_percent">パーセント</string>
+    <string name="content_description_divide">割る</string>
+    <string name="content_description_multiply">掛ける</string>
+    <string name="content_description_minus">マイナス</string>
+    <string name="content_description_plus">プラス</string>
+    <string name="content_description_equals">イコール</string>
+    <string name="content_description_sign">符号を反転</string>
+    <string name="content_description_decimal">小数点</string>
+    <string name="content_description_square_root">平方根</string>
+    <string name="content_description_square">2乗</string>
+    <string name="content_description_power">べき乗</string>
+    <string name="content_description_pi">円周率</string>
+    <string name="content_description_factorial">階乗</string>
+    <string name="error_divide_by_zero">0で割ることはできません。</string>
+    <string name="error_domain">関数の定義域外です。</string>
+    <string name="error_overflow">結果が大きすぎます。</string>
+    <string name="error_malformed">式が正しくありません。</string>
+    <string name="error_incomplete">式が完成していません。</string>
+
+    <string name="content_description_second">逆関数</string>
+    <string name="content_description_sin">サイン</string>
+    <string name="content_description_cos">コサイン</string>
+    <string name="content_description_tan">タンジェント</string>
+    <string name="content_description_asin">アークサイン</string>
+    <string name="content_description_acos">アークコサイン</string>
+    <string name="content_description_atan">アークタンジェント</string>
+    <string name="content_description_ln">自然対数</string>
+    <string name="content_description_log">常用対数</string>
+    <string name="content_description_exp">eのべき乗</string>
+    <string name="content_description_exp10">10のべき乗</string>
+    <string name="content_description_e">ネイピア数</string>
+    <string name="content_description_ee">指数表記の指数</string>
+    <string name="content_description_ans">前回の結果</string>
+    <string name="content_description_mod">剰余</string>
+    <string name="content_description_reciprocal">逆数</string>
+    <string name="content_description_abs">絶対値</string>
+    <string name="content_description_root">n乗根</string>
+    <string name="content_description_show_scientific">関数を表示</string>
+    <string name="content_description_hide_scientific">関数を非表示</string>
+    <string name="content_description_angle_unit_deg">角度の単位: 度</string>
+    <string name="content_description_angle_unit_rad">角度の単位: ラジアン</string>
+    <string name="label_switch_to_radians">ラジアンに切り替え</string>
+    <string name="label_switch_to_degrees">度に切り替え</string>
+    <string name="error_paste">クリップボードに数値や式がありません。</string>
+
+    <!-- Programmer -->
+    <string name="title_mode_programmer">プログラマー</string>
+    <string name="content_description_mode">モード: %1$s</string>
+    <string name="label_signed">符号付き</string>
+    <string name="label_unsigned">符号なし</string>
+    <string name="label_overflow_wrapped">オーバーフロー – 結果を切り捨て</string>
+    <string name="title_bits">ビット</string>
+    <string name="content_description_bit">ビット %1$d</string>
+    <string name="desc_not_decimal_digit">10進数の数字ではありません</string>
+    <string name="desc_not_octal_digit">8進数の数字ではありません</string>
+    <string name="desc_not_binary_digit">2進数の数字ではありません</string>
+    <string name="content_description_shift_left">左シフト</string>
+    <string name="content_description_shift_right">右シフト</string>
+    <string name="content_description_rotate_left">左ローテート</string>
+    <string name="content_description_rotate_right">右ローテート</string>
+    <plurals name="label_word_size">
+        <item quantity="other">%d ビット</item>
+    </plurals>
+
+    <!-- Converter -->
+    <string name="title_mode_converter">単位換算</string>
+    <string name="title_category_length">長さ</string>
+    <string name="title_category_mass">質量</string>
+    <string name="title_category_temperature">温度</string>
+    <string name="title_category_volume">体積</string>
+    <string name="title_category_area">面積</string>
+    <string name="title_category_speed">速度</string>
+    <string name="title_category_time">時間</string>
+    <string name="title_category_data">データ</string>
+    <string name="title_category_fuel">燃費</string>
+    <string name="title_category_pressure">圧力</string>
+    <string name="title_category_energy">エネルギー</string>
+    <string name="title_category_power">仕事率</string>
+    <string name="title_category_angle">角度</string>
+    <string name="title_category_frequency">周波数</string>
+    <string name="title_unit_group_metric">メートル法</string>
+    <string name="title_unit_group_imperial_us">ヤード・ポンド法</string>
+    <string name="title_unit_group_other">その他</string>
+    <string name="title_unit_group_decimal">10進</string>
+    <string name="title_unit_group_binary">2進</string>
+    <string name="title_unit_group_bits">ビット</string>
+    <string name="label_unit_target">変換先の単位</string>
+    <string name="label_unit_source">変換元の単位</string>
+    <string name="hint_search_units">単位を検索</string>
+    <string name="button_all_units">すべての単位</string>
+    <string name="content_description_swap_units">単位を入れ替え</string>
+    <string name="content_description_from">変換元: %1$s</string>
+    <string name="content_description_to">変換先: %1$s</string>
+    <string name="msg_fuel_zero">これらの単位は反比例の関係にあるため、0は換算できません。</string>
+
+    <!-- Converter: unit names -->
+    <string name="unit_length_millimeter">ミリメートル</string>
+    <string name="unit_length_centimeter">センチメートル</string>
+    <string name="unit_length_meter">メートル</string>
+    <string name="unit_length_kilometer">キロメートル</string>
+    <string name="unit_length_inch">インチ</string>
+    <string name="unit_length_foot">フィート</string>
+    <string name="unit_length_yard">ヤード</string>
+    <string name="unit_length_mile">マイル</string>
+    <string name="unit_length_nautical_mile">海里</string>
+    <string name="unit_mass_milligram">ミリグラム</string>
+    <string name="unit_mass_gram">グラム</string>
+    <string name="unit_mass_kilogram">キログラム</string>
+    <string name="unit_mass_metric_ton">トン</string>
+    <string name="unit_mass_ounce">オンス</string>
+    <string name="unit_mass_pound">ポンド</string>
+    <string name="unit_mass_stone">ストーン</string>
+    <string name="unit_mass_short_ton">米トン</string>
+    <string name="unit_mass_long_ton">英トン</string>
+    <string name="unit_temperature_celsius">セルシウス度</string>
+    <string name="unit_temperature_fahrenheit">ファーレンハイト度</string>
+    <string name="unit_temperature_kelvin">ケルビン</string>
+    <string name="unit_volume_milliliter">ミリリットル</string>
+    <string name="unit_volume_liter">リットル</string>
+    <string name="unit_volume_cubic_meter">立方メートル</string>
+    <string name="unit_volume_teaspoon_us">小さじ（米）</string>
+    <string name="unit_volume_tablespoon_us">大さじ（米）</string>
+    <string name="unit_volume_fluid_ounce_us">液量オンス（米）</string>
+    <string name="unit_volume_fluid_ounce_imperial">液量オンス（英）</string>
+    <string name="unit_volume_cup_us">カップ（米）</string>
+    <string name="unit_volume_pint_us">パイント（米）</string>
+    <string name="unit_volume_pint_imperial">パイント（英）</string>
+    <string name="unit_volume_gallon_us">ガロン（米）</string>
+    <string name="unit_volume_gallon_imperial">ガロン（英）</string>
+    <string name="unit_volume_cubic_inch">立方インチ</string>
+    <string name="unit_volume_cubic_foot">立方フィート</string>
+    <string name="unit_area_square_millimeter">平方ミリメートル</string>
+    <string name="unit_area_square_centimeter">平方センチメートル</string>
+    <string name="unit_area_square_meter">平方メートル</string>
+    <string name="unit_area_hectare">ヘクタール</string>
+    <string name="unit_area_square_kilometer">平方キロメートル</string>
+    <string name="unit_area_square_inch">平方インチ</string>
+    <string name="unit_area_square_foot">平方フィート</string>
+    <string name="unit_area_square_yard">平方ヤード</string>
+    <string name="unit_area_acre">エーカー</string>
+    <string name="unit_area_square_mile">平方マイル</string>
+    <string name="unit_speed_meter_per_second">メートル毎秒</string>
+    <string name="unit_speed_kilometer_per_hour">キロメートル毎時</string>
+    <string name="unit_speed_mile_per_hour">マイル毎時</string>
+    <string name="unit_speed_knot">ノット</string>
+    <string name="unit_speed_foot_per_second">フィート毎秒</string>
+    <string name="unit_time_millisecond">ミリ秒</string>
+    <string name="unit_time_second">秒</string>
+    <string name="unit_time_minute">分</string>
+    <string name="unit_time_hour">時間</string>
+    <string name="unit_time_day">日</string>
+    <string name="unit_time_week">週</string>
+    <string name="unit_time_year">年</string>
+    <string name="unit_data_bit">ビット</string>
+    <string name="unit_data_byte">バイト</string>
+    <string name="unit_data_kilobyte">キロバイト</string>
+    <string name="unit_data_megabyte">メガバイト</string>
+    <string name="unit_data_gigabyte">ギガバイト</string>
+    <string name="unit_data_terabyte">テラバイト</string>
+    <string name="unit_data_kibibyte">キビバイト</string>
+    <string name="unit_data_mebibyte">メビバイト</string>
+    <string name="unit_data_gibibyte">ギビバイト</string>
+    <string name="unit_data_tebibyte">テビバイト</string>
+    <string name="unit_data_kilobit">キロビット</string>
+    <string name="unit_data_megabit">メガビット</string>
+    <string name="unit_data_gigabit">ギガビット</string>
+    <string name="unit_fuel_liter_per_100km">リットル毎100 km</string>
+    <string name="unit_fuel_kilometer_per_liter">キロメートル毎リットル</string>
+    <string name="unit_fuel_mpg_us">マイル毎ガロン（米）</string>
+    <string name="unit_fuel_mpg_imperial">マイル毎ガロン（英）</string>
+    <string name="unit_pressure_pascal">パスカル</string>
+    <string name="unit_pressure_hectopascal">ヘクトパスカル</string>
+    <string name="unit_pressure_kilopascal">キロパスカル</string>
+    <string name="unit_pressure_bar">バール</string>
+    <string name="unit_pressure_millibar">ミリバール</string>
+    <string name="unit_pressure_atmosphere">標準大気圧</string>
+    <string name="unit_pressure_psi">重量ポンド毎平方インチ</string>
+    <string name="unit_pressure_mmhg">水銀柱ミリメートル</string>
+    <string name="unit_pressure_inhg">水銀柱インチ</string>
+    <string name="unit_energy_joule">ジュール</string>
+    <string name="unit_energy_kilojoule">キロジュール</string>
+    <string name="unit_energy_calorie">カロリー</string>
+    <string name="unit_energy_kilocalorie">キロカロリー</string>
+    <string name="unit_energy_watt_hour">ワット時</string>
+    <string name="unit_energy_kilowatt_hour">キロワット時</string>
+    <string name="unit_energy_electronvolt">電子ボルト</string>
+    <string name="unit_energy_btu">英熱量</string>
+    <string name="unit_power_watt">ワット</string>
+    <string name="unit_power_kilowatt">キロワット</string>
+    <string name="unit_power_megawatt">メガワット</string>
+    <string name="unit_power_metric_horsepower">仏馬力</string>
+    <string name="unit_power_mechanical_horsepower">英馬力</string>
+    <string name="unit_power_btu_per_hour">BTU毎時</string>
+    <string name="unit_angle_degree">度</string>
+    <string name="unit_angle_radian">ラジアン</string>
+    <string name="unit_angle_gradian">グラード</string>
+    <string name="unit_angle_arcminute">分（角度）</string>
+    <string name="unit_angle_arcsecond">秒（角度）</string>
+    <string name="unit_angle_turn">回転</string>
+    <string name="unit_frequency_hertz">ヘルツ</string>
+    <string name="unit_frequency_kilohertz">キロヘルツ</string>
+    <string name="unit_frequency_megahertz">メガヘルツ</string>
+    <string name="unit_frequency_gigahertz">ギガヘルツ</string>
+    <string name="unit_frequency_rpm">回転毎分</string>
+    <string name="unit_power_metric_horsepower_symbol">PS</string>
+    <string name="unit_frequency_rpm_symbol">rpm</string>
+
+    <!-- History -->
+    <string name="tooltip_history">履歴</string>
+    <string name="title_history">履歴</string>
+    <string name="tooltip_clear_history">履歴を消去</string>
+    <string name="menu_insert_expression">式を挿入</string>
+    <string name="menu_copy_result">結果をコピー</string>
+    <string name="menu_copy_expression">式をコピー</string>
+    <string name="menu_delete">削除</string>
+    <string name="msg_entry_deleted">計算を削除しました</string>
+    <string name="msg_history_cleared">履歴を消去しました</string>
+    <string name="button_undo">元に戻す</string>
+    <string name="msg_history_empty">計算はまだありません</string>
+    <string name="label_today">今日</string>
+    <string name="label_yesterday">昨日</string>
+
+    <!-- Settings: calculation, keypad, history, backup -->
+    <string name="title_group_calculation">計算</string>
+    <string name="label_decimal_places">小数点以下の桁数</string>
+    <string name="label_automatic">自動</string>
+    <string name="label_scientific_notation">指数表記</string>
+    <string name="label_always">常に</string>
+    <string name="label_never">使用しない</string>
+    <string name="desc_notation_automatic">数値が収まらない場合</string>
+    <string name="desc_notation_always">すべての結果を 1.23 × 10¹⁵ の形式で表示</string>
+    <string name="desc_notation_never">すべての桁を表示。長い数値は横にスクロールします。</string>
+    <string name="label_thousands_separator">桁区切り</string>
+    <string name="title_group_keypad">キーパッド</string>
+    <string name="label_vibrate_on_key">キー操作時のバイブレーション</string>
+    <string name="title_settings_history">履歴</string>
+    <string name="desc_settings_history_row">各モードの直近 1,000 件の計算</string>
+    <string name="desc_history_limit">履歴には各モードの直近 1,000 件の計算が保存されます。消去すると、電卓とプログラマーの両方のリストが削除されます。</string>
+    <string name="button_clear_history">履歴を消去</string>
+    <string name="title_backup">バックアップと復元</string>
+    <string name="desc_backup_row">設定と履歴を 1 つのファイルに</string>
+    <string name="msg_backup_intro">バックアップには、設定、単位換算の単位の組み合わせ、プログラマー モードのワードサイズ、両方の履歴リストが含まれます。</string>
+    <string name="msg_backup_not_in">入力中の式と前回の結果はバックアップに含まれません。</string>
+    <string name="label_create_backup">バックアップを作成</string>
+    <string name="label_last_backup">前回のバックアップ: %s</string>
+    <string name="label_no_backup">バックアップはまだありません</string>
+    <string name="label_saving_backup">保存しています…</string>
+    <string name="label_restore_backup">バックアップから復元</string>
+    <string name="desc_restore_backup">設定と履歴を置き換えます</string>
+    <string name="msg_backup_saved"><![CDATA[バックアップを <b>%s</b> として保存しました]]></string>
+    <string name="error_backup_write"><![CDATA[<b>%s</b> を書き込めませんでした。]]></string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> はこのアプリのバックアップではありません。]]></string>
+    <string name="error_backup_newer">このバックアップは新しいバージョンのアプリで作成されました。復元するにはアプリを更新してください。</string>
+    <string name="error_backup_unreadable"><![CDATA[<b>%s</b> を読み込めませんでした。]]></string>
+    <string name="title_restore_confirm">このバックアップを復元しますか？</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – %2$s にバージョン %3$s で作成]]></string>
+    <string name="msg_restore_summary">計算: %1$d 件、プログラマー モード: %2$d 件。現在の設定と履歴は置き換えられます。</string>
+    <string name="msg_restored">復元した計算: %1$d 件、プログラマー モード: %2$d 件</string>
+    <string name="button_show">表示</string>
+
+    <!-- Settings: keeping history -->
+    <string name="label_keep_history">履歴を保存</string>
+    <string name="desc_keep_history_on">計算、前回の結果、単位換算の値を保持します</string>
+    <string name="desc_keep_history_off">アプリを閉じると何も保持されません</string>
+    <string name="label_history_off">オフ</string>
+    <string name="title_confirm_history_off">履歴をオフにしますか？</string>
+    <string name="msg_confirm_history_off">両方の履歴リストが削除されます。以降、計算、前回の結果、単位換算の値はアプリを閉じると破棄されます。</string>
+    <string name="button_turn_off">オフにする</string>
+
+    <!-- Widget -->
+    <string name="widget_calculator_name">電卓</string>
+    <string name="widget_calculator_description">ホーム画面ですばやく計算できます。</string>
+    <string name="content_description_widget_expression">式: %1$s</string>
+    <string name="content_description_widget_result">結果: %1$s</string>
+    <string name="content_description_widget_empty">電卓。入力はありません。</string>
+    <string name="content_description_key_add">プラス</string>
+    <string name="content_description_key_subtract">マイナス</string>
+    <string name="content_description_key_multiply">掛ける</string>
+    <string name="content_description_key_divide">割る</string>
+    <string name="content_description_key_percent">パーセント</string>
+    <string name="content_description_key_equals">イコール</string>
+
+    <!-- Settings -->
+    <string name="title_settings">設定</string>
+    <string name="title_settings_group_app">アプリ</string>
+    <string name="title_settings_group_data">データ</string>
+
+    <!-- Settings › Language -->
+    <string name="title_settings_language">言語</string>
+    <string name="language_system_default">システムのデフォルト</string>
+
+    <!-- Settings › Reset -->
+    <string name="title_settings_reset">リセット</string>
+    <string name="desc_settings_reset_row">履歴はそのまま残ります</string>
+    <string name="desc_settings_reset">すべての設定がデフォルトに戻り、アプリはシステムの言語で表示されます。履歴はそのまま残ります。</string>
+    <string name="button_restore_defaults">デフォルトに戻す</string>
+    <string name="title_confirm_restore_defaults">デフォルトに戻しますか？</string>
+    <string name="msg_confirm_restore_defaults">すべての設定がデフォルトに戻り、アプリはシステムの言語で表示されます。履歴は変更されません。</string>
+    <string name="msg_defaults_restored">デフォルトの設定に戻しました</string>
+
+    <!-- Settings › About -->
+    <string name="title_settings_about">このアプリについて</string>
+    <string name="label_version_value">バージョン %s</string>
+    <string name="whats_new_title">新機能</string>
+    <string name="whats_new_badge">NEW</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="other">バージョン %1$s、%2$d 件の変更</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">バージョン %1$s に更新しました</string>
+    <string name="title_about_license">ライセンス</string>
+    <string name="msg_license_english_only">法的拘束力を持つのは英語の原文のみです。</string>
+    <string name="label_licenses">オープンソース ライセンス</string>
+    <string name="desc_licenses">このアプリで使用しているオープンソース コンポーネント</string>
+    <string name="title_about_source">ソースコード</string>
+    <string name="msg_about_privacy">このアプリはインターネットにアクセスしません。計算はすべてスマートフォン内に留まります。アカウント、分析、その他のサービスはありません。</string>
+</resources>

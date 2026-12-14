@@ -21,7 +21,7 @@ sealed interface Scale {
     data class Inverse(val factor: Rational) : Scale
 }
 
-/** A unit: [id] names its strings (`unit_<category>_<id>`), [symbol] is the same in both languages. */
+/** A unit: [id] names its strings (`unit_<category>_<id>`), [symbol] is the same in every language. */
 data class UnitDef(val category: Category, val id: String, val symbol: String, val group: UnitGroup, val scale: Scale)
 
 /**

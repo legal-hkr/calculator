@@ -70,7 +70,7 @@ fun SettingsRootScreen(
     val version = BuildConfig.VERSION_NAME.removePrefix("v")
     // Read on every composition: changing it recreates the activity anyway
     val language = appLanguages.firstOrNull { it.tag == currentLanguageTag(context) } ?: appLanguages.first()
-    val decimalComma = LocalConfiguration.current.locales[0].language == "pl"
+    val decimalComma = NumberStyle.decimalCommaFor(LocalConfiguration.current.locales[0].language)
     val automatic = stringResource(R.string.label_automatic)
     SettingsPage(title = stringResource(R.string.title_settings), onBack = onBack) {
         SettingsGroup(stringResource(R.string.title_group_calculation)) {

@@ -145,7 +145,7 @@ class CalculatorWidget : AppWidgetProvider() {
         /** Numbers in the app's language and its Calculation settings (SPEC-widget §7.3). */
         private suspend fun style(app: CalculatorApplication): NumberStyle {
             val settings = app.preferences.calcSettings.first()
-            val decimalComma = app.resources.configuration.locales[0].language == "pl"
+            val decimalComma = NumberStyle.decimalCommaFor(app.resources.configuration.locales[0].language)
             return NumberStyle(decimalComma = decimalComma, grouping = settings.grouping, decimals = settings.decimals, notation = settings.notation)
         }
 

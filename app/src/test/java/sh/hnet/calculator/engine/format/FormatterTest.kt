@@ -35,6 +35,11 @@ class FormatterTest {
         assertEquals("-1234,5", Formatter.format(q("-1234.5"), pl, 20).copy)
     }
 
+    @Test fun decimalCommaByLanguage() {
+        for (language in listOf("pl", "de", "es", "fr")) assertTrue(language, NumberStyle.decimalCommaFor(language))
+        for (language in listOf("en", "ja", "zh")) assertFalse(language, NumberStyle.decimalCommaFor(language))
+    }
+
     @Test fun automaticDecimalsCutNotRounded() {
         check("0.33333333", false, Formatter.format(frac(1, 3), en, 10))
         check("0.66666666", false, Formatter.format(frac(2, 3), en, 10))

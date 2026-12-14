@@ -10,13 +10,20 @@ enum class Notation { AUTOMATIC, ALWAYS, NEVER }
 
 /** How numbers are written: by the app's language and the settings. */
 data class NumberStyle(
-    /** Polish: decimal comma and a narrow no-break space between thousands; English: point and comma. */
+    /** Polish, German, Spanish and French: decimal comma and a narrow no-break space between thousands; the others: point and comma. */
     val decimalComma: Boolean,
     val grouping: Boolean = true,
     /** null: as many decimals as fit, trailing zeros dropped; 0–10: that many, rounded half-up (D6). */
     val decimals: Int? = null,
     val notation: Notation = Notation.AUTOMATIC,
 ) {
+    companion object {
+        private val DECIMAL_COMMA = setOf("pl", "de", "es", "fr")
+
+        /** Whether the app's [language] writes a decimal comma; its thousands then go by the narrow no-break space (SI), so a point never groups. */
+        fun decimalCommaFor(language: String): Boolean = language in DECIMAL_COMMA
+    }
+
     val decimalSeparator: Char get() = if (decimalComma) ',' else '.'
     val groupSeparator: Char get() = if (decimalComma) ' ' else ','
 }

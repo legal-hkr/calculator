@@ -115,7 +115,7 @@ fun HistoryScreen(
 ) {
     val app = LocalContext.current.applicationContext as CalculatorApplication
     val settings by app.preferences.calcSettings.collectAsState(CalcSettings())
-    val decimalComma = LocalConfiguration.current.locales[0].language == "pl"
+    val decimalComma = NumberStyle.decimalCommaFor(LocalConfiguration.current.locales[0].language)
     val style = remember(decimalComma, settings) {
         NumberStyle(decimalComma = decimalComma, grouping = settings.grouping, decimals = settings.decimals, notation = settings.notation)
     }

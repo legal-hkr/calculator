@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">计算器</string>
+
+    <!-- Common -->
+    <string name="button_cancel">取消</string>
+    <string name="button_close">关闭</string>
+    <string name="button_copy">复制</string>
+    <string name="button_restore">恢复</string>
+    <string name="content_description_back">返回</string>
+    <string name="msg_copied">已复制</string>
+    <string name="msg_no_browser">没有可以打开此链接的应用</string>
+
+    <!-- Calculator -->
+    <string name="title_mode_calculator">计算器</string>
+    <string name="tooltip_settings">设置</string>
+    <string name="content_description_delete">删除</string>
+    <string name="desc_delete_long_press">长按可全部清除</string>
+    <string name="content_description_clear">清除</string>
+    <string name="content_description_bracket">括号</string>
+    <string name="content_description_open_bracket">左括号</string>
+    <string name="content_description_percent">百分比</string>
+    <string name="content_description_divide">除</string>
+    <string name="content_description_multiply">乘</string>
+    <string name="content_description_minus">减</string>
+    <string name="content_description_plus">加</string>
+    <string name="content_description_equals">等于</string>
+    <string name="content_description_sign">切换正负号</string>
+    <string name="content_description_decimal">小数点</string>
+    <string name="content_description_square_root">平方根</string>
+    <string name="content_description_square">平方</string>
+    <string name="content_description_power">乘方</string>
+    <string name="content_description_pi">圆周率</string>
+    <string name="content_description_factorial">阶乘</string>
+    <string name="error_divide_by_zero">不能除以零。</string>
+    <string name="error_domain">超出函数的定义域。</string>
+    <string name="error_overflow">结果太大。</string>
+    <string name="error_malformed">表达式无效。</string>
+    <string name="error_incomplete">表达式不完整。</string>
+
+    <string name="content_description_second">反函数</string>
+    <string name="content_description_sin">正弦</string>
+    <string name="content_description_cos">余弦</string>
+    <string name="content_description_tan">正切</string>
+    <string name="content_description_asin">反正弦</string>
+    <string name="content_description_acos">反余弦</string>
+    <string name="content_description_atan">反正切</string>
+    <string name="content_description_ln">自然对数</string>
+    <string name="content_description_log">常用对数</string>
+    <string name="content_description_exp">e 的幂</string>
+    <string name="content_description_exp10">10 的幂</string>
+    <string name="content_description_e">自然常数 e</string>
+    <string name="content_description_ee">科学记数法指数</string>
+    <string name="content_description_ans">上次结果</string>
+    <string name="content_description_mod">余数</string>
+    <string name="content_description_reciprocal">倒数</string>
+    <string name="content_description_abs">绝对值</string>
+    <string name="content_description_root">n 次方根</string>
+    <string name="content_description_show_scientific">显示科学函数</string>
+    <string name="content_description_hide_scientific">隐藏科学函数</string>
+    <string name="content_description_angle_unit_deg">角度单位：度</string>
+    <string name="content_description_angle_unit_rad">角度单位：弧度</string>
+    <string name="label_switch_to_radians">切换到弧度</string>
+    <string name="label_switch_to_degrees">切换到度</string>
+    <string name="error_paste">剪贴板中没有数字或表达式。</string>
+
+    <!-- Programmer -->
+    <string name="title_mode_programmer">程序员</string>
+    <string name="content_description_mode">模式：%1$s</string>
+    <string name="label_signed">有符号</string>
+    <string name="label_unsigned">无符号</string>
+    <string name="label_overflow_wrapped">溢出 – 结果已截断</string>
+    <string name="title_bits">位</string>
+    <string name="content_description_bit">第 %1$d 位</string>
+    <string name="desc_not_decimal_digit">不是十进制数字</string>
+    <string name="desc_not_octal_digit">不是八进制数字</string>
+    <string name="desc_not_binary_digit">不是二进制数字</string>
+    <string name="content_description_shift_left">左移</string>
+    <string name="content_description_shift_right">右移</string>
+    <string name="content_description_rotate_left">循环左移</string>
+    <string name="content_description_rotate_right">循环右移</string>
+    <plurals name="label_word_size">
+        <item quantity="other">%d 位</item>
+    </plurals>
+
+    <!-- Converter -->
+    <string name="title_mode_converter">单位换算</string>
+    <string name="title_category_length">长度</string>
+    <string name="title_category_mass">质量</string>
+    <string name="title_category_temperature">温度</string>
+    <string name="title_category_volume">体积</string>
+    <string name="title_category_area">面积</string>
+    <string name="title_category_speed">速度</string>
+    <string name="title_category_time">时间</string>
+    <string name="title_category_data">数据</string>
+    <string name="title_category_fuel">油耗</string>
+    <string name="title_category_pressure">压力</string>
+    <string name="title_category_energy">能量</string>
+    <string name="title_category_power">功率</string>
+    <string name="title_category_angle">角度</string>
+    <string name="title_category_frequency">频率</string>
+    <string name="title_unit_group_metric">公制</string>
+    <string name="title_unit_group_imperial_us">英制和美制</string>
+    <string name="title_unit_group_other">其他</string>
+    <string name="title_unit_group_decimal">十进制</string>
+    <string name="title_unit_group_binary">二进制</string>
+    <string name="title_unit_group_bits">位</string>
+    <string name="label_unit_target">目标单位</string>
+    <string name="label_unit_source">源单位</string>
+    <string name="hint_search_units">搜索单位</string>
+    <string name="button_all_units">所有单位</string>
+    <string name="content_description_swap_units">交换单位</string>
+    <string name="content_description_from">从：%1$s</string>
+    <string name="content_description_to">到：%1$s</string>
+    <string name="msg_fuel_zero">这些单位成反比，因此无法换算零。</string>
+
+    <!-- Converter: unit names -->
+    <string name="unit_length_millimeter">毫米</string>
+    <string name="unit_length_centimeter">厘米</string>
+    <string name="unit_length_meter">米</string>
+    <string name="unit_length_kilometer">千米</string>
+    <string name="unit_length_inch">英寸</string>
+    <string name="unit_length_foot">英尺</string>
+    <string name="unit_length_yard">码</string>
+    <string name="unit_length_mile">英里</string>
+    <string name="unit_length_nautical_mile">海里</string>
+    <string name="unit_mass_milligram">毫克</string>
+    <string name="unit_mass_gram">克</string>
+    <string name="unit_mass_kilogram">千克</string>
+    <string name="unit_mass_metric_ton">吨</string>
+    <string name="unit_mass_ounce">盎司</string>
+    <string name="unit_mass_pound">磅</string>
+    <string name="unit_mass_stone">英石</string>
+    <string name="unit_mass_short_ton">美吨</string>
+    <string name="unit_mass_long_ton">英吨</string>
+    <string name="unit_temperature_celsius">摄氏度</string>
+    <string name="unit_temperature_fahrenheit">华氏度</string>
+    <string name="unit_temperature_kelvin">开尔文</string>
+    <string name="unit_volume_milliliter">毫升</string>
+    <string name="unit_volume_liter">升</string>
+    <string name="unit_volume_cubic_meter">立方米</string>
+    <string name="unit_volume_teaspoon_us">茶匙（美制）</string>
+    <string name="unit_volume_tablespoon_us">汤匙（美制）</string>
+    <string name="unit_volume_fluid_ounce_us">液量盎司（美制）</string>
+    <string name="unit_volume_fluid_ounce_imperial">液量盎司（英制）</string>
+    <string name="unit_volume_cup_us">杯（美制）</string>
+    <string name="unit_volume_pint_us">品脱（美制）</string>
+    <string name="unit_volume_pint_imperial">品脱（英制）</string>
+    <string name="unit_volume_gallon_us">加仑（美制）</string>
+    <string name="unit_volume_gallon_imperial">加仑（英制）</string>
+    <string name="unit_volume_cubic_inch">立方英寸</string>
+    <string name="unit_volume_cubic_foot">立方英尺</string>
+    <string name="unit_area_square_millimeter">平方毫米</string>
+    <string name="unit_area_square_centimeter">平方厘米</string>
+    <string name="unit_area_square_meter">平方米</string>
+    <string name="unit_area_hectare">公顷</string>
+    <string name="unit_area_square_kilometer">平方千米</string>
+    <string name="unit_area_square_inch">平方英寸</string>
+    <string name="unit_area_square_foot">平方英尺</string>
+    <string name="unit_area_square_yard">平方码</string>
+    <string name="unit_area_acre">英亩</string>
+    <string name="unit_area_square_mile">平方英里</string>
+    <string name="unit_speed_meter_per_second">米每秒</string>
+    <string name="unit_speed_kilometer_per_hour">千米每小时</string>
+    <string name="unit_speed_mile_per_hour">英里每小时</string>
+    <string name="unit_speed_knot">节</string>
+    <string name="unit_speed_foot_per_second">英尺每秒</string>
+    <string name="unit_time_millisecond">毫秒</string>
+    <string name="unit_time_second">秒</string>
+    <string name="unit_time_minute">分钟</string>
+    <string name="unit_time_hour">小时</string>
+    <string name="unit_time_day">天</string>
+    <string name="unit_time_week">周</string>
+    <string name="unit_time_year">年</string>
+    <string name="unit_data_bit">比特</string>
+    <string name="unit_data_byte">字节</string>
+    <string name="unit_data_kilobyte">千字节</string>
+    <string name="unit_data_megabyte">兆字节</string>
+    <string name="unit_data_gigabyte">吉字节</string>
+    <string name="unit_data_terabyte">太字节</string>
+    <string name="unit_data_kibibyte">二进制千字节</string>
+    <string name="unit_data_mebibyte">二进制兆字节</string>
+    <string name="unit_data_gibibyte">二进制吉字节</string>
+    <string name="unit_data_tebibyte">二进制太字节</string>
+    <string name="unit_data_kilobit">千比特</string>
+    <string name="unit_data_megabit">兆比特</string>
+    <string name="unit_data_gigabit">吉比特</string>
+    <string name="unit_fuel_liter_per_100km">升每百公里</string>
+    <string name="unit_fuel_kilometer_per_liter">千米每升</string>
+    <string name="unit_fuel_mpg_us">英里每加仑（美制）</string>
+    <string name="unit_fuel_mpg_imperial">英里每加仑（英制）</string>
+    <string name="unit_pressure_pascal">帕斯卡</string>
+    <string name="unit_pressure_hectopascal">百帕</string>
+    <string name="unit_pressure_kilopascal">千帕</string>
+    <string name="unit_pressure_bar">巴</string>
+    <string name="unit_pressure_millibar">毫巴</string>
+    <string name="unit_pressure_atmosphere">标准大气压</string>
+    <string name="unit_pressure_psi">磅力每平方英寸</string>
+    <string name="unit_pressure_mmhg">毫米汞柱</string>
+    <string name="unit_pressure_inhg">英寸汞柱</string>
+    <string name="unit_energy_joule">焦耳</string>
+    <string name="unit_energy_kilojoule">千焦</string>
+    <string name="unit_energy_calorie">卡路里</string>
+    <string name="unit_energy_kilocalorie">千卡</string>
+    <string name="unit_energy_watt_hour">瓦时</string>
+    <string name="unit_energy_kilowatt_hour">千瓦时</string>
+    <string name="unit_energy_electronvolt">电子伏特</string>
+    <string name="unit_energy_btu">英热单位</string>
+    <string name="unit_power_watt">瓦特</string>
+    <string name="unit_power_kilowatt">千瓦</string>
+    <string name="unit_power_megawatt">兆瓦</string>
+    <string name="unit_power_metric_horsepower">公制马力</string>
+    <string name="unit_power_mechanical_horsepower">英制马力</string>
+    <string name="unit_power_btu_per_hour">英热单位每小时</string>
+    <string name="unit_angle_degree">度</string>
+    <string name="unit_angle_radian">弧度</string>
+    <string name="unit_angle_gradian">百分度</string>
+    <string name="unit_angle_arcminute">角分</string>
+    <string name="unit_angle_arcsecond">角秒</string>
+    <string name="unit_angle_turn">圈</string>
+    <string name="unit_frequency_hertz">赫兹</string>
+    <string name="unit_frequency_kilohertz">千赫</string>
+    <string name="unit_frequency_megahertz">兆赫</string>
+    <string name="unit_frequency_gigahertz">吉赫</string>
+    <string name="unit_frequency_rpm">转每分</string>
+    <string name="unit_power_metric_horsepower_symbol">PS</string>
+    <string name="unit_frequency_rpm_symbol">rpm</string>
+
+    <!-- History -->
+    <string name="tooltip_history">历史记录</string>
+    <string name="title_history">历史记录</string>
+    <string name="tooltip_clear_history">清除历史记录</string>
+    <string name="menu_insert_expression">插入表达式</string>
+    <string name="menu_copy_result">复制结果</string>
+    <string name="menu_copy_expression">复制表达式</string>
+    <string name="menu_delete">删除</string>
+    <string name="msg_entry_deleted">已删除计算</string>
+    <string name="msg_history_cleared">已清除历史记录</string>
+    <string name="button_undo">撤消</string>
+    <string name="msg_history_empty">还没有计算</string>
+    <string name="label_today">今天</string>
+    <string name="label_yesterday">昨天</string>
+
+    <!-- Settings: calculation, keypad, history, backup -->
+    <string name="title_group_calculation">计算</string>
+    <string name="label_decimal_places">小数位数</string>
+    <string name="label_automatic">自动</string>
+    <string name="label_scientific_notation">科学记数法</string>
+    <string name="label_always">始终</string>
+    <string name="label_never">从不</string>
+    <string name="desc_notation_automatic">数字显示不下时</string>
+    <string name="desc_notation_always">所有结果都显示为 1.23 × 10¹⁵</string>
+    <string name="desc_notation_never">显示所有位数。长数字可横向滚动。</string>
+    <string name="label_thousands_separator">千位分隔符</string>
+    <string name="title_group_keypad">键盘</string>
+    <string name="label_vibrate_on_key">按键时振动</string>
+    <string name="title_settings_history">历史记录</string>
+    <string name="desc_settings_history_row">每种模式最近 1,000 次计算</string>
+    <string name="desc_history_limit">历史记录保存每种模式最近 1,000 次计算。清除后会删除计算器和程序员两个列表。</string>
+    <string name="button_clear_history">清除历史记录</string>
+    <string name="title_backup">备份和恢复</string>
+    <string name="desc_backup_row">设置和历史记录保存在一个文件中</string>
+    <string name="msg_backup_intro">备份包含设置、单位换算的单位组合、程序员模式的字长和两个历史记录列表。</string>
+    <string name="msg_backup_not_in">正在输入的表达式和上次结果不包含在备份中。</string>
+    <string name="label_create_backup">创建备份</string>
+    <string name="label_last_backup">上次备份：%s</string>
+    <string name="label_no_backup">还没有备份</string>
+    <string name="label_saving_backup">正在保存…</string>
+    <string name="label_restore_backup">从备份恢复</string>
+    <string name="desc_restore_backup">替换设置和历史记录</string>
+    <string name="msg_backup_saved"><![CDATA[备份已保存为 <b>%s</b>]]></string>
+    <string name="error_backup_write"><![CDATA[无法写入 <b>%s</b>。]]></string>
+    <string name="error_backup_not_ours"><![CDATA[<b>%s</b> 不是此应用的备份。]]></string>
+    <string name="error_backup_newer">此备份由更新版本的应用创建。请先更新应用再恢复。</string>
+    <string name="error_backup_unreadable"><![CDATA[无法读取 <b>%s</b>。]]></string>
+    <string name="title_restore_confirm">要恢复此备份吗？</string>
+    <string name="msg_restore_from"><![CDATA[<b>%1$s</b> – 于 %2$s 由版本 %3$s 创建。]]></string>
+    <string name="msg_restore_summary">计算：%1$d，程序员模式：%2$d。当前的设置和历史记录将被替换。</string>
+    <string name="msg_restored">已恢复计算：%1$d，程序员模式：%2$d</string>
+    <string name="button_show">显示</string>
+
+    <!-- Settings: keeping history -->
+    <string name="label_keep_history">保存历史记录</string>
+    <string name="desc_keep_history_on">保留计算、上次结果和单位换算的值</string>
+    <string name="desc_keep_history_off">关闭应用后不保留任何内容</string>
+    <string name="label_history_off">已关闭</string>
+    <string name="title_confirm_history_off">要关闭历史记录吗？</string>
+    <string name="msg_confirm_history_off">两个历史记录列表都将被删除。之后，关闭应用时会舍弃计算、上次结果和单位换算的值。</string>
+    <string name="button_turn_off">关闭</string>
+
+    <!-- Widget -->
+    <string name="widget_calculator_name">计算器</string>
+    <string name="widget_calculator_description">在主屏幕上快速计算。</string>
+    <string name="content_description_widget_expression">表达式：%1$s</string>
+    <string name="content_description_widget_result">结果：%1$s</string>
+    <string name="content_description_widget_empty">计算器。尚未输入任何内容。</string>
+    <string name="content_description_key_add">加</string>
+    <string name="content_description_key_subtract">减</string>
+    <string name="content_description_key_multiply">乘</string>
+    <string name="content_description_key_divide">除</string>
+    <string name="content_description_key_percent">百分比</string>
+    <string name="content_description_key_equals">等于</string>
+
+    <!-- Settings -->
+    <string name="title_settings">设置</string>
+    <string name="title_settings_group_app">应用</string>
+    <string name="title_settings_group_data">数据</string>
+
+    <!-- Settings › Language -->
+    <string name="title_settings_language">语言</string>
+    <string name="language_system_default">系统默认</string>
+
+    <!-- Settings › Reset -->
+    <string name="title_settings_reset">重置</string>
+    <string name="desc_settings_reset_row">历史记录保持不变</string>
+    <string name="desc_settings_reset">所有设置将恢复默认，应用将跟随系统语言。历史记录保持不变。</string>
+    <string name="button_restore_defaults">恢复默认设置</string>
+    <string name="title_confirm_restore_defaults">要恢复默认设置吗？</string>
+    <string name="msg_confirm_restore_defaults">所有设置都将恢复默认，应用将跟随系统语言。历史记录不会改变。</string>
+    <string name="msg_defaults_restored">已恢复默认设置</string>
+
+    <!-- Settings › About -->
+    <string name="title_settings_about">关于</string>
+    <string name="label_version_value">版本 %s</string>
+    <string name="whats_new_title">新功能</string>
+    <string name="whats_new_badge">新</string>
+    <plurals name="whats_new_row_supporting">
+        <item quantity="other">版本 %1$s，%2$d 项更改</item>
+    </plurals>
+    <string name="whats_new_updated_snackbar">已更新到版本 %1$s</string>
+    <string name="title_about_license">许可</string>
+    <string name="msg_license_english_only">仅英文原文具有法律约束力。</string>
+    <string name="label_licenses">开源许可</string>
+    <string name="desc_licenses">此应用使用的开源组件</string>
+    <string name="title_about_source">源代码</string>
+    <string name="msg_about_privacy">此应用无法访问互联网。所有计算都保留在手机上。无需帐号，没有分析，也没有其他服务。</string>
+</resources>

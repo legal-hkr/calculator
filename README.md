@@ -46,7 +46,7 @@ Calculator calculates exactly: 0.1 + 0.2 is 0.3, and 1 ÷ 3 × 3 is 1. Irrationa
 - **History**: For Calculator and Programmer modes, with day groups, reuse, copy and delete; or none at all, with nothing kept after the app closes
 - **Results**: Decimal places, scientific notation and the thousands separator
 - **Backup and restore** of settings and history to a file you choose
-- **Language**: English or Polish, independent of the system language
+- **Language**: English, German, Spanish, French, Japanese, Polish or Simplified Chinese, independent of the system language
 ## Requirements
  
 - Android 14 (API level 34) or higher

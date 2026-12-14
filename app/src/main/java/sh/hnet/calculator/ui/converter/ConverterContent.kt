@@ -86,6 +86,7 @@ import sh.hnet.calculator.ui.calculator.ExpressionLine
 import sh.hnet.calculator.ui.calculator.FittedLine
 import sh.hnet.calculator.ui.calculator.message
 import sh.hnet.calculator.ui.calculator.resultText
+import sh.hnet.calculator.ui.settings.appLanguages
 import java.util.Locale
 
 private val TextStyle.tabular: TextStyle get() = copy(fontFeatureSettings = "tnum")
@@ -282,14 +283,14 @@ private fun UnitCard(vm: ConverterViewModel, fromCard: Boolean, style: NumberSty
     }
 }
 
-/** Names and symbols in both languages, for the search (SPEC §7.3: "in" and "cal" both find inch). */
+/** Names and symbols in every app language, for the search (SPEC §7.3: "in" and "cal" both find inch). */
 @Composable
 private fun searchTexts(category: Category): Map<String, String> {
     val context = LocalContext.current
     val configuration = LocalConfiguration.current
     return remember(category, configuration) {
-        val localized = listOf(Locale.ENGLISH, Locale.forLanguageTag("pl")).map { locale ->
-            context.createConfigurationContext(Configuration(configuration).apply { setLocale(locale) }).resources
+        val localized = appLanguages.filter { it.tag.isNotEmpty() }.map { language ->
+            context.createConfigurationContext(Configuration(configuration).apply { setLocale(Locale.forLanguageTag(language.tag)) }).resources
         }
         Units.of(category).associate { u ->
             val names = localized.joinToString(" ") { r ->

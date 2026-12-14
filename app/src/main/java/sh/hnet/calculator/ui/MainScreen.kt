@@ -67,7 +67,7 @@ fun MainScreen(onOpenSettings: () -> Unit, onOpenHistory: (HistoryMode) -> Unit,
     val mode by store.lastMode.collectAsState(null)
     val settings by app.preferences.calcSettings.collectAsState(CalcSettings())
     // Numbers follow the app's language, not the region (SPEC §2.9)
-    val decimalComma = LocalConfiguration.current.locales[0].language == "pl"
+    val decimalComma = NumberStyle.decimalCommaFor(LocalConfiguration.current.locales[0].language)
     val style = remember(decimalComma, settings) {
         NumberStyle(decimalComma = decimalComma, grouping = settings.grouping, decimals = settings.decimals, notation = settings.notation)
     }
