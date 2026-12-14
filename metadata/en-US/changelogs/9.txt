@@ -1,0 +1,4 @@
+v0.2.7
+
+Changes:
+- Updated libraries and build tools

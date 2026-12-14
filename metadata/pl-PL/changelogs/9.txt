@@ -1,0 +1,4 @@
+v0.2.7
+
+Zmiany:
+- Nowe wersje bibliotek i narzędzi do budowania
