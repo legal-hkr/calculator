@@ -218,7 +218,7 @@ class ProgrammerViewModel(application: Application) : AndroidViewModel(applicati
 
     /** A history entry's result at the cursor, as a whole number. */
     fun insertValue(v: Real) {
-        v.rational?.takeIf { it.isInteger } ?: return
+        if (v.rational?.isInteger != true) return
         press(Key.Insert(Token.Value(v)))
     }
 
