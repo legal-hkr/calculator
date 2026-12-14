@@ -1,0 +1,6 @@
+v0.2.8
+
+Nowości:
+- Języki: niemiecki, hiszpański, francuski, japoński i chiński uproszczony
+- Po niemiecku, hiszpańsku i francusku liczby mają przecinek dziesiętny
+- Wyszukiwanie jednostek znajduje je po nazwach w każdym języku

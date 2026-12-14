@@ -3,7 +3,7 @@
  
 A private calculator for Android: basic and scientific, programmer mode and a unit converter, with exact decimal arithmetic and no Internet access.
  
-**Current version**: v0.2.7
+**Current version**: v0.2.8
  
 Source code and releases: [git.hnet.sh/hkr/calculator](https://git.hnet.sh/hkr/calculator)
  
@@ -35,7 +35,7 @@ Calculator calculates exactly: 0.1 + 0.2 is 0.3, and 1 ÷ 3 × 3 is 1. Irrationa
  
 - **Categories**: 14, from length and mass to data, fuel consumption and frequency
 - **Exact**: Factors from the units’ definitions; US and imperial units listed separately
-- **Search**: Units by name or symbol in English and Polish, or all units of a category in one list
+- **Search**: Units by name or symbol in any of the app’s languages, or all units of a category in one list
 ### Widget
 
 - **On the home screen**: The four basic operations, percent and sign change, with the app’s exact arithmetic and a live preview

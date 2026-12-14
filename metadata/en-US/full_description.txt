@@ -16,7 +16,7 @@ Programmer:
 Converter:
 - 14 categories, from length and mass to data, fuel consumption and frequency
 - Exact factors from the units’ definitions; US and imperial units listed separately
-- Unit search by name or symbol in English and Polish, or all units of a category in one list
+- Unit search by name or symbol in any of the app’s languages, or all units of a category in one list
 
 Widget:
 - A calculator on the home screen: the four basic operations, percent and sign change, with the app’s exact arithmetic and a live preview
@@ -26,5 +26,5 @@ And also:
 - History for Calculator and Programmer modes, with day groups, reuse, copy and delete; or no history at all, with nothing kept after the app closes
 - Decimal places, scientific notation, the thousands separator and key vibration
 - Backup and restore of settings and history to a file you choose
-- English and Polish, independent of the system language
+- English, German, Spanish, French, Japanese, Polish and Simplified Chinese, independent of the system language
 - Material 3 Expressive design with your phone’s colors

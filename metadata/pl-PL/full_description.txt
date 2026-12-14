@@ -16,7 +16,7 @@ Programista:
 Przelicznik:
 - 14 kategorii, od długości i masy po dane, zużycie paliwa i częstotliwość
 - Dokładne przeliczniki z definicji jednostek; jednostki amerykańskie i brytyjskie rozróżnione
-- Wyszukiwanie jednostek po nazwie i symbolu, po polsku i angielsku, albo lista wszystkich jednostek kategorii
+- Wyszukiwanie jednostek po nazwie i symbolu w każdym z języków aplikacji albo lista wszystkich jednostek kategorii
 
 Widżet:
 - Kalkulator na ekranie głównym: cztery podstawowe działania, procent i zmiana znaku, z dokładną arytmetyką aplikacji i podglądem wyniku na żywo
@@ -26,5 +26,5 @@ A także:
 - Historia trybów Kalkulator i Programista, pogrupowana według dni, z ponownym użyciem, kopiowaniem i usuwaniem; albo bez historii, wtedy po zamknięciu aplikacji nic nie jest zachowywane
 - Miejsca po przecinku, notacja naukowa, separator tysięcy i wibracja klawiszy
 - Kopia zapasowa ustawień i historii w wybranym pliku
-- Język polski lub angielski, niezależnie od języka systemu
+- Języki: polski, angielski, niemiecki, hiszpański, francuski, japoński i chiński uproszczony, niezależnie od języka systemu
 - Wygląd Material 3 Expressive w kolorach systemu

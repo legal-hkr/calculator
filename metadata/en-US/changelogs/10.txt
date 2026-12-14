@@ -1,0 +1,6 @@
+v0.2.8
+
+New:
+- New languages: German, Spanish, French, Japanese and Simplified Chinese
+- German, Spanish and French write numbers with a decimal comma
+- Unit search finds units by their names in every language

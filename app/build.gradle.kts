@@ -18,8 +18,8 @@ android {
         applicationId = "sh.hnet.calculator"
         minSdk = 34
         targetSdk = 37
-        versionCode = 9
-        versionName = "v0.2.7"
+        versionCode = 10
+        versionName = "v0.2.8"
     }
 
     buildTypes {
